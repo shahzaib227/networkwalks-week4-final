@@ -32,27 +32,27 @@ See [`report/REPORT.md`](report/REPORT.md) for full details, evidence, risk rati
 ## Screenshot index
 
 ### `screenshots/M1-recon-and-access/` — Milestone 1: Initial Access
-1. `01-recon-robots-txt.png` — `robots.txt` disclosing sensitive paths
-2. `02-patient-portal-login-clean.png` — Patient portal login page (baseline)
-3. `03-sqli-test-sql-error-triggered.png` — SQLi test triggering a verbose MySQL error
-4. `04-sqli-payload-admin-bypass.png` — Injection payload (`admin'--`) submitted against the login form
-5. `05-authenticated-my-lab-reports.png` — Authenticated "My Reports" page showing the 3 target PDFs
+1. [`01-recon-robots-txt.png`](screenshots/M1-recon-and-access/01-recon-robots-txt.png) — `robots.txt` disclosing sensitive paths
+2. [`02-patient-portal-login-clean.png`](screenshots/M1-recon-and-access/02-patient-portal-login-clean.png) — Patient portal login page (baseline)
+3. [`03-sqli-test-sql-error-triggered.png`](screenshots/M1-recon-and-access/03-sqli-test-sql-error-triggered.png) — SQLi test triggering a verbose MySQL error
+4. [`04-sqli-payload-admin-bypass.png`](screenshots/M1-recon-and-access/04-sqli-payload-admin-bypass.png) — Injection payload (`admin'--`) submitted against the login form
+5. [`05-authenticated-my-lab-reports.png`](screenshots/M1-recon-and-access/05-authenticated-my-lab-reports.png) — Authenticated "My Reports" page showing the 3 target PDFs
 
 ### `screenshots/M2-cracking-and-extraction/` — Milestone 2: Data Extraction
-6. `06-hash-calculator-pdf1-hash-extracted.png` — pdf2john/hashcat-compatible hash extracted from report 1
-7. `07-cracker-success-pdf1-123456.png` — Report 1 cracked (`123456`)
-8. `08-cracker-success-pdf2-password.png` — Report 2 cracked (`password`)
-9. `09-cracker-fail-pdf3-wordlist-exhausted.png` — Report 3: built-in wordlist exhausted with no match
-10. `10-pdf-hashes-extracted-all3.png` — All three extracted hashes
-11. `11-qpdf-decrypt-report1-report2.png` — `qpdf --decrypt` producing readable reports 1 and 2
-12. `12-downloads-folder-decrypted-files.png` — Working directory showing encrypted + decrypted files
+6. [`06-hash-calculator-pdf1-hash-extracted.png`](screenshots/M2-cracking-and-extraction/06-hash-calculator-pdf1-hash-extracted.png) — pdf2john/hashcat-compatible hash extracted from report 1
+7. [`07-cracker-success-pdf1-123456.png`](screenshots/M2-cracking-and-extraction/07-cracker-success-pdf1-123456.png) — Report 1 cracked (`123456`)
+8. [`08-cracker-success-pdf2-password.png`](screenshots/M2-cracking-and-extraction/08-cracker-success-pdf2-password.png) — Report 2 cracked (`password`)
+9. [`09-cracker-fail-pdf3-wordlist-exhausted.png`](screenshots/M2-cracking-and-extraction/09-cracker-fail-pdf3-wordlist-exhausted.png) — Report 3: built-in wordlist exhausted with no match
+10. [`10-pdf-hashes-extracted-all3.png`](screenshots/M2-cracking-and-extraction/10-pdf-hashes-extracted-all3.png) — All three extracted hashes
+11. [`11-qpdf-decrypt-report1-report2.png`](screenshots/M2-cracking-and-extraction/11-qpdf-decrypt-report1-report2.png) — `qpdf --decrypt` producing readable reports 1 and 2
+12. [`12-downloads-folder-decrypted-files.png`](screenshots/M2-cracking-and-extraction/12-downloads-folder-decrypted-files.png) — Working directory showing encrypted + decrypted files
 
 ### `screenshots/M3-metadata-pivot-and-data-exposure/` — Milestone 3: Critical Exposure
-13. `13-exiftool-report3-metadata-pivot.png` — Hidden metadata pointing to `/old`
-14. `14-old-directory-listing-db-backup.png` — Directory listing exposing `mediroza_db_backup_2019.sql`
-15. `15-salary-table-part1.png` — Recovered employee salary data (part 1)
-16. `16-salary-table-part2-employees.png` — Recovered employee salary data (part 2)
-17. `17-shareholder-register.png` — Recovered hospital shareholder register
+13. [`13-exiftool-report3-metadata-pivot.png`](screenshots/M3-metadata-pivot-and-data-exposure/13-exiftool-report3-metadata-pivot.png) — Hidden metadata pointing to `/old`
+14. [`14-old-directory-listing-db-backup.png`](screenshots/M3-metadata-pivot-and-data-exposure/14-old-directory-listing-db-backup.png) — Directory listing exposing `mediroza_db_backup_2019.sql`
+15. [`15-salary-table-part1.png`](screenshots/M3-metadata-pivot-and-data-exposure/15-salary-table-part1.png) — Recovered employee salary data (part 1)
+16. [`16-salary-table-part2-employees.png`](screenshots/M3-metadata-pivot-and-data-exposure/16-salary-table-part2-employees.png) — Recovered employee salary data (part 2)
+17. [`17-shareholder-register.png`](screenshots/M3-metadata-pivot-and-data-exposure/17-shareholder-register.png) — Recovered hospital shareholder register
 
 ## Disclaimer
 
